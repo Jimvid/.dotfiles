@@ -6,6 +6,11 @@ profile docked-lg {
     output "LG Electronics LG ULTRAGEAR 311NTZN69469" enable mode 3840x2160@60Hz scale 1.5 position 0,0
 }
 
+profile docked-benq {
+    output eDP-1 disable
+    output "BNQ BenQ RD320UA TCR00750019" enable mode 3840x2160@60Hz scale 1 position 0,0
+}
+
 profile docked {
     output eDP-1 disable
     output DP-2 enable scale 1.2500 position 0,0
