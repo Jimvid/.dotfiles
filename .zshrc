@@ -49,3 +49,10 @@ export CHROME_EXECUTABLE=$(which chromium)
 
 # opencode
 export PATH=/home/jimvid/.opencode/bin:$PATH
+
+# bun completions
+[ -s "/home/jimvid/.bun/_bun" ] && source "/home/jimvid/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
