@@ -6,7 +6,7 @@ import qs
 Row {
     id: root
     required property var screen
-    readonly property var monitor: Hyprland.monitorFor(screen)
+    readonly property var monitor: Hyprland.monitors.values.find(m => m.name === root.screen?.name) ?? null
     readonly property int dot: 6     // dot diameter, also the bar's thickness
     readonly property int bar: 22    // length of the active bar
 
