@@ -5,12 +5,11 @@ set -e
 mkdir -p ~/.local/bin
 export PATH="$HOME/.local/bin:$PATH"   # installers below land here; arch does not add it by default
 
-# -> ~/.local/bin/herdr
-command -v herdr >/dev/null || curl -fsSL https://herdr.dev/install.sh | sh
+# -> ~/.local/share/herdr-app, linked as ~/.local/bin/herdr-app; also brings ~/.local/bin/herdr-core
+command -v herdr-app >/dev/null || curl -fsSL https://releases.herdr.dev/app/install.sh | sh
 
-# -> ~/.local/bin/claude; the integration gives herdr the agent-state hook
+# -> ~/.local/bin/claude
 command -v claude >/dev/null || curl -fsSL https://claude.ai/install.sh | bash
-herdr integration status | grep -q '^claude: current' || herdr integration install claude
 
 # arch's rustup package ships without a default toolchain
 rustup show active-toolchain >/dev/null 2>&1 || rustup default stable

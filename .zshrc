@@ -12,7 +12,6 @@ plugins=(
     fzf-tab
     zsh-syntax-highlighting
     command-not-found
-    herdr
 )
 
 # General Aliases
