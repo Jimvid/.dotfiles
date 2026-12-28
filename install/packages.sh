@@ -22,9 +22,9 @@ sudo pacman -S --needed --noconfirm \
     xdg-desktop-portal-hyprland xdg-desktop-portal-gtk xdg-utils xdg-user-dirs \
     qt5-wayland qt6-wayland qt6-virtualkeyboard \
     grim slurp wl-clipboard cliphist brightnessctl python-pillow \
-    adwaita-icon-theme \
-    `# files: yazi in ghostty, udiskie mounts removable drives, previews via poppler/ffmpegthumbnailer/7zip` \
-    yazi udiskie ouch 7zip poppler ffmpegthumbnailer imagemagick imv mpv qalculate-gtk \
+    adwaita-icon-theme adw-gtk-theme \
+    `# files: thunar (gvfs: trash and network), udiskie mounts removable drives, previews via poppler/ffmpegthumbnailer/7zip` \
+    thunar gvfs udiskie ouch 7zip poppler ffmpegthumbnailer imagemagick imv mpv qalculate-gtk \
     noto-fonts noto-fonts-emoji gsettings-desktop-schemas \
     `# terminal and shell` \
     ghostty zsh neovim vim nano \

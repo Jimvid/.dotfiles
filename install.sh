@@ -26,6 +26,7 @@ step vpn.sh
 
 mkdir -p ~/dev/work ~/dev/personal ~/screenshots
 ./symlink.sh
+step icons.sh
 step desktop.sh
 ~/.local/bin/wallpaper.sh wallpapers/tropic_island_night.jpg
 

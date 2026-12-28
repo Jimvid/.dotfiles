@@ -2,7 +2,7 @@
 -- https://wiki.hypr.land/Configuring/
 
 local terminal    = "ghostty"
-local fileManager = "ghostty -e yazi"
+local fileManager = "thunar"
 local menu        = "rofi -show drun"
 local browser     = "chromium"
 local mainMod     = "SUPER"
