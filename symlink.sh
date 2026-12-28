@@ -25,6 +25,7 @@ links=(
     .config/herdr-app/keys.json
     .config/herdr-app/settings.json
     .config/herdr-app/themes/catppuccin.json
+    .config/herdr-app/themes/rose-pine.json
     .config/herdr-app/mods/sessions
     .local/share/fonts
     wallpapers
