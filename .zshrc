@@ -46,9 +46,6 @@ export NVM_DIR="$HOME/.config/nvm"
 export PATH="$HOME/fvm/bin:$HOME/fvm/default/bin:$PATH"
 export CHROME_EXECUTABLE=$(which chromium)
 
-# opencode
-export PATH=/home/jimvid/.opencode/bin:$PATH
-
 # bun completions
 [ -s "/home/jimvid/.bun/_bun" ] && source "/home/jimvid/.bun/_bun"
 

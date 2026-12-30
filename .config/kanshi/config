@@ -16,6 +16,22 @@ profile docked {
     output DP-2 enable scale 1.2500 position 0,0
 }
 
+# desktop: same monitors, no laptop panel
+profile desktop-lg {
+    output "LG Electronics LG ULTRAGEAR 311NTZN69469" enable mode 3840x2160@60Hz scale 1.5 position 0,0
+}
+
+profile desktop-benq {
+    output "BNQ BenQ RD320UA TCR00750019" enable mode 3840x2160@60Hz scale 1 position 0,0
+}
+
+# tv: mirrors the laptop panel. kanshi cannot mirror, so hyprland does it once the profile is applied
+profile tv {
+    output eDP-1 enable scale 1.00 position 0,0
+    output "Panasonic Industry Company Panasonic-TV 0x01010101" enable mode 3840x2160@60Hz scale 2 position 1920,0
+    exec hyprctl eval 'hl.monitor({ output = "HDMI-A-1", mode = "3840x2160@60", position = "auto", scale = 1, mirror = "eDP-1" })'
+}
+
 profile laptop {
     output eDP-1 enable scale 1.00 position 0,0
 }

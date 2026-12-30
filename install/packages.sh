@@ -7,7 +7,7 @@ pacman -Qq uwsm waybar 2>/dev/null | xargs -r sudo pacman -Rns --noconfirm
 sudo pacman -S --needed --noconfirm \
     `# base system` \
     base base-devel linux linux-firmware amd-ucode efibootmgr \
-    btrfs-progs snapper zram-generator smartmontools pciutils \
+    btrfs-progs snapper zram-generator smartmontools pciutils usbutils \
     networkmanager iwd modemmanager wireguard-tools wireless_tools bluez bluez-utils bluez-tools \
     power-profiles-daemon powertop \
     `# graphics` \
@@ -29,9 +29,9 @@ sudo pacman -S --needed --noconfirm \
     `# terminal and shell` \
     ghostty zsh neovim vim nano \
     `# cli tools` \
-    git openssh github-cli lazygit fzf ripgrep fd zoxide jq lsd tree btop wget unzip man-db \
-    go go-task opentofu rustup just docker pnpm \
+    git openssh age github-cli lazygit fzf ripgrep fd zoxide jq lsd tree btop wget unzip man-db \
+    go go-task opentofu aws-cli-v2 rustup just docker pnpm \
     `# flutter (fvm installs the sdk, see tools.sh)` \
     clang cmake ninja pkgconf gtk3 glu xz zip chromium \
     `# apps` \
-    zed gimp
+    zed gimp openscad

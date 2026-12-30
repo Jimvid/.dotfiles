@@ -21,4 +21,7 @@ yay -S --needed --noconfirm \
     "${docker_desktop[@]}" \
     1password \
     sddm-astronaut-theme \
-    ripdrag
+    ripdrag \
+    bambustudio-bin \
+    faugus-launcher \
+    curseforge
